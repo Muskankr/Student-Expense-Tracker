@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h2>Student Expense Tracker</h2>
+
+<label>Expense: </label>
+<input type="text" id="expense" placeholder="Enter expense name">
+<br>
+<label>Amount: </label>
+<input type="number" id="amount" placeholder="Enter amount">
+<br>
+<button onclick="addExpense()">Add Expense</button>
+
+<table id="expenseTable">
+  <tr>
+    <th>Expense</th>
+    <th>Amount</th>
+  </tr>
+</table>
+
+<div id="total">Total: 0</div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
